@@ -1,0 +1,20 @@
+{
+  "server": {
+    "repository": "https://github.com/binwiederhier/ntfy.git",
+    "tag": "v2.38.4",
+    "commit": "69eb1dca47729c30849bb688e521f7c95dd2aba9",
+    "directory": "ntfy"
+  },
+  "android": {
+    "repository": "https://github.com/binwiederhier/ntfy-android.git",
+    "tag": "v1.25.2",
+    "commit": "51730a0f06cebfad59f1b7bc0cb6d5c47082b032",
+    "directory": "ntfy-android"
+  },
+  "ios": {
+    "repository": "https://github.com/binwiederhier/ntfy-ios.git",
+    "tag": "v1.9.0",
+    "commit": "5349f1efbd6b37fcfdeff38a4295727ab467cea0",
+    "directory": "ntfy-ios"
+  }
+}
